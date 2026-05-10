@@ -1,4 +1,4 @@
-let numeroMaximo = 100;
+let numeroMaximo = 10;
 let listaNumeroEscolhidos = []
 
 let numeroSecreto = gerarNumeroAleatorio();
